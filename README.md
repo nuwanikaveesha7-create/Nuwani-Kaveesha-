@@ -41,5 +41,5 @@ My goal is to become a Healthcare Data Scientist and use data science and machin
 
 ## 📫 Connect With Me
 
-- LinkedIn: Add your LinkedIn profile URL here
+- LinkedIn: www.linkedin.com/in/nuwani-kaveesha-5012b7312
 - GitHub: https://github.com/nuwanikaveesha7-create
